@@ -1,0 +1,60 @@
+{
+  "name": "MedicoAI",
+  "short_name": "MedicoAI",
+  "description": "AI-Powered Study Companion for Medical Students",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0f1729",
+  "theme_color": "#0EA5E9",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "education",
+    "medical",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "AI Tutor",
+      "url": "/dashboard/tutor",
+      "description": "Get AI explanations for any topic"
+    },
+    {
+      "name": "Flashcards",
+      "url": "/dashboard/flashcards",
+      "description": "Review your flashcards"
+    },
+    {
+      "name": "Quick Quiz",
+      "url": "/dashboard/quiz",
+      "description": "Take a quick quiz"
+    }
+  ]
+}

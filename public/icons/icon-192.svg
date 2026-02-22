@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14B8A6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.25" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <!-- Shine overlay -->
+  <rect width="192" height="96" rx="42" fill="url(#shine)"/>
+  <!-- Mortar board cap - flat top -->
+  <rect x="56" y="68" width="80" height="10" rx="3" fill="white" opacity="0.95"/>
+  <!-- Board string / tassel bit -->
+  <rect x="92" y="57" width="8" height="14" rx="3" fill="white" opacity="0.95"/>
+  <!-- Cap top diamond -->
+  <rect x="72" y="54" width="48" height="20" rx="4" fill="white" opacity="0.95"/>
+  <!-- Hood / base of mortar board -->
+  <path d="M62 78 L96 96 L130 78 L96 62 Z" fill="white" opacity="0.85"/>
+  <!-- Stethoscope curve -->
+  <path d="M72 112 Q60 112 60 126 Q60 140 78 140 Q96 140 96 126" stroke="white" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.95"/>
+  <circle cx="96" cy="146" r="8" fill="white" opacity="0.95"/>
+  <!-- Tassel line -->
+  <line x1="96" y1="57" x2="118" y2="80" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="118" cy="84" r="4" fill="white" opacity="0.8"/>
+</svg>
